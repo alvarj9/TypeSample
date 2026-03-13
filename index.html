@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dracula | Gothic Typography Project</title>
+    
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Metal+Mania&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('castle.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Crimson Text', serif;
+            color: #f4f4f4;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.75);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .flex-container {
+            display: flex;
+            max-width: 1000px;
+            margin: 0 auto;
+            gap: 30px;
+            background: rgba(255, 255, 255, 0.05); 
+            padding: 40px;
+            border-left: 3px solid #b10000;
+        }
+
+        .main-column {
+            flex: 2;
+        }
+
+        .sidebar {
+            flex: 1;
+            background: rgba(177, 0, 0, 0.1);
+            padding: 20px;
+            border: 1px dashed #b10000;
+            font-size: 1rem;
+            height: fit-content;
+        }
+
+        .sidebar h3 {
+            font-family: 'Metal Mania', cursive;
+            color: #b10000;
+            margin-top: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-family: 'Metal Mania', cursive;
+            font-size: 4.5rem;
+            color: #b10000;
+            text-align: center;
+            text-shadow: 4px 4px 10px #000; 
+            margin-top: 0;
+        }
+
+        .bat-image {
+            float: right;
+            width: 150px;
+            margin: 0 0 15px 15px;
+            mix-blend-mode: screen; 
+            filter: drop-shadow(0 0 8px rgba(177, 0, 0, 0.6));
+        }
+
+        .intro::first-letter {
+            font: 5rem 'Metal Mania', cursive;
+            float: left;
+            color: #b10000;
+            margin-right: 8px;
+        }
+
+        .pull-quote {
+            font-style: italic;
+            font-size: 1.6rem;
+            color: #e0e0e0;
+            margin: 30px 0;
+            padding-left: 15px;
+            border-left: 5px solid #b10000;
+        }
+
+        p {
+            font-size: 1.25rem;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #888;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+<div class="overlay">
+    <h1>Dracula</h1>
+
+    <div class="flex-container">
+        <main class="main-column">
+            <p class="intro">
+                <img src="bat.jpg" alt="A gothic bat silhouette" class="bat-image">
+                
+                Left Munich at 8:35 P.M., on 1st May, arriving at Vienna early next morning; should have arrived at 6:46, but train was delayed an hour. Budapest seems a wonderful place &mdash; the "Pearl of the Danube" &mdash; from the glimpse which I got of it from the train.
+            </p>
+
+            <blockquote class="pull-quote">
+                &ldquo;I am Dracula; and I bid you welcome, Mr. Harker, to my house. Come in; the night air is chill.&rdquo;
+            </blockquote>
+
+            <p>
+                The light of the lamps fell upon him &mdash; he was a man of cold and cruel aspect &mdash; and as he moved, his hand touched mine. I could not repress a shudder. It may have been that his presence was oppressive, but I felt a grip of steel &frac12; an inch thick would have been more merciful.
+            </p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Author Bio</h3>
+            <p><strong>Bram Stoker</strong> was an Irish author, best known today for his 1897 Gothic horror novel <em>Dracula</em>.</p>
+            <p>Before writing, he spent years researching European folklore and mythological stories of vampires &trade;.</p>
+        </aside>
+    </div>
+
+    <footer>
+        Bram Stoker &copy; 1897 &bull; All Rights Reserved &reg; <br>
+    </footer>
+</div>
+
+</body>
+</html>
